@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" fill="none">
+  <rect width="1000" height="1000" fill="#22211f"/>
+  <rect x="32" y="32" width="936" height="936" stroke="#3a3936" stroke-width="2"/>
+  <path d="M80 154H920M80 846H920" stroke="#3a3936" stroke-width="2"/>
+  <text x="80" y="122" fill="#aaa69f" font-family="Arial,sans-serif" font-size="22" letter-spacing="4">TEMPORARY PLACEHOLDER</text>
+  <text x="80" y="478" fill="#f2f0eb" font-family="Arial,sans-serif" font-size="66" letter-spacing="-2">APPAREL</text>
+  <text x="80" y="558" fill="#f2f0eb" font-family="Arial,sans-serif" font-size="66" letter-spacing="-2">DESIGN</text>
+  <text x="80" y="624" fill="#aaa69f" font-family="Arial,sans-serif" font-size="24">Not actual portfolio work</text>
+  <text x="80" y="890" fill="#aaa69f" font-family="monospace" font-size="18" letter-spacing="2">REPLACE WITH APPROVED IMAGE</text>
+</svg>
